@@ -9470,9 +9470,9 @@
         "logo": "https://static.wikia.nocookie.net/logopedia/images/b/b8/Goldmines_Bollywood.jpg",
         "user_agent": "Premium Plugx",
         "type": "dash",
-        "mpd_url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809",
+        "mpd_url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8",
         "headers": {
-            "cookie": "__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"
+            "cookie": ""
         },
         "expires_in": null,
         "clearkey": ""
@@ -9484,9 +9484,23 @@
         "logo": "https://upload.wikimedia.org/wikipedia/en/6/68/Goldmines.jpg",
         "user_agent": "Premium Plugx",
         "type": "dash",
-        "mpd_url": "https://cdn.pishow.tv/ott/live/1459/master.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809",
+        "mpd_url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8",
         "headers": {
-            "cookie": "__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"
+            "cookie": ""
+        },
+        "expires_in": null,
+        "clearkey": ""
+    },
+    {
+        "id": "87457",
+        "name": "Goldmines Movies",
+        "group": "Movies",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4eUYjC3U5L6Cn2gQ9n8nlQ0832K_8MN4blpQLmEXCng&s=10",
+        "user_agent": "Premium Plugx",
+        "type": "dash",
+        "mpd_url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8",
+        "headers": {
+            "cookie": ""
         },
         "expires_in": null,
         "clearkey": ""
@@ -9498,9 +9512,9 @@
         "logo": "https://i.postimg.cc/tTJMDJ95/Goldmines2.png",
         "user_agent": "Premium Plugx",
         "type": "dash",
-        "mpd_url": "https://cdn.pishow.tv/ott/live/1460/master.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809",
+        "mpd_url": "https://samitaorigin.tangotv.in/GOLDMINES2/SAMITAORIGIN/index.m3u8",
         "headers": {
-            "cookie": "__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"
+            "cookie": ""
         },
         "expires_in": null,
         "clearkey": ""
@@ -9512,9 +9526,9 @@
         "logo": "https://yt3.googleusercontent.com/_X6U6bMLF-pTu5wBMFwsSI6aubGrXk2B0kUKdGiLIMqFLyDIne4Ot4ro76BS1S8fX3pWcCwS=s900-c-k-c0x00ffffff-no-rj",
         "user_agent": "Premium Plugx",
         "type": "dash",
-        "mpd_url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESACTION/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809",
+        "mpd_url": "https://samitaorigin.tangotv.in/GOLDMINESACTION/SAMITAORIGIN/index.m3u8",
         "headers": {
-            "cookie": "__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"
+            "cookie": ""
         },
         "expires_in": null,
         "clearkey": ""
