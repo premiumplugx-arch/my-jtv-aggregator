@@ -4124,7 +4124,7 @@
         "type": "dash",
         "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen2HDSTB_BTS/WDVLive/index.mpd",
         "headers": {
-            "cookie": "__hdnea__=st=1797789315~exp=1797810915~acl=/bpk-tv/SonySportsTen2HDSTB_BTS/WDVLive/*~hmac=29a5fb5bc82351c8d5f2bb206a893a7cb5d118ab657425b25a78b1881f8b6074"
+            "cookie": "__hdnea__=st=1797811514~exp=1797833114~acl=/bpk-tv/SonySportsTen2HDSTB_BTS/WDVLive/*~hmac=481e003ebe8714551560d299c3f0146c95092ece7902a5e5c59025cf59847db7"
         },
         "expires_in": null,
         "clearkey": "84e65beaaafe5025bcfe200dd578b439:9de2b3c4fab329cc200f5e8fc141a78e,bc3eb526f6125a33a8f44658daeb03f5:511554c790f7bd575bd0aa1e9c17f34c"
@@ -18278,7 +18278,7 @@
         "type": "dash",
         "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd",
         "headers": {
-            "cookie": "__hdnea__=st=1797789317~exp=1797810917~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=b139a7168207004df59b630b79a285f20c66069ba4454aa4b5f494e00934efb5"
+            "cookie": "__hdnea__=st=1797811517~exp=1797833117~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=122312f34446e1ab66b213e1b94da7b00b95a19f6f1938238cce91d568de9705"
         },
         "expires_in": null,
         "clearkey": "8fc8499852ea5182b2a9307bd921cea1:c0ff2fbd59e26d6633f98af470c4d7b6,272c9b98274250f1b0bae9e19612275a:0fbbb12efcf16e2817b3c881847b2abf,fe38155e1cee53778db627b35bd2d20b:13d7c44c0e3fee8d9186a0491207629c,337fe34bbf2152c1bfe5ea8787072cd4:4efacd3a5af887dea393f0b957d266b6,cc04426ac28359a7b620934ddbbecb7c:0074c460557b1f21a60fa0aada550e3a"
@@ -18432,7 +18432,7 @@
         "type": "dash",
         "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/index.mpd",
         "headers": {
-            "cookie": "__hdnea__=st=1797789316~exp=1797810916~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=9e612a914adce7bb34dc532b23361e3f00d85cf0736c39130cd4e9ed54b415e4"
+            "cookie": "__hdnea__=st=1797811516~exp=1797833116~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=217376413a5ad79c56e26e38c3d9eb6d0df0eff2e16107e9cb77b3226fd7f4cc"
         },
         "expires_in": null,
         "clearkey": "ea7985dacbb95f1c9d62e5a1675142e5:39d5910ca04841b5f32bf24623cdae58"
@@ -18446,7 +18446,7 @@
         "type": "dash",
         "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd",
         "headers": {
-            "cookie": "__hdnea__=st=1797789316~exp=1797810916~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=3ca4aa0ea115e319ce4e2fcde4cc784a34cc7968a95c99ab8fc30639857a7874"
+            "cookie": "__hdnea__=st=1797811516~exp=1797833116~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=28fb0039481e6e2a1db80904b3a3e9b68371a0392c41109126b483c7325304db"
         },
         "expires_in": null,
         "clearkey": "45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba"
@@ -18460,7 +18460,7 @@
         "type": "dash",
         "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndXploreHD_BTS/WDVLive/index.mpd",
         "headers": {
-            "cookie": "__hdnea__=st=1797789315~exp=1797810915~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=64bc728ac63084b9fe85a598d793079b5f0ed85f945a6e5834e8d4e2f84e4c02"
+            "cookie": "__hdnea__=st=1797811514~exp=1797833114~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=076dfa0142d1a043f660155511e876782627a52be948f9005774ea80b521f26b"
         },
         "expires_in": null,
         "clearkey": "67e52f4bdcfc525898be0446feb7f185:8cf5c24b168105bca24b358eb05f6df4"
