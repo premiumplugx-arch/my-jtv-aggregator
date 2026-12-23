@@ -4382,90 +4382,6 @@
         "clearkey": "59414fca13b95985ad38ba9074840a81:16e62faf7f2ef75112ebb98377a2a03e"
     },
     {
-        "id": "0-9-zeecafehd",
-        "name": "Unite8 Sports 1 HD",
-        "group": "LIVE SPORTS | STREAMX",
-        "logo": "https://i.postimg.cc/FH40r1LZ/unite8-1HD.png",
-        "user_agent": "Premium Plugx",
-        "type": "dash",
-        "mpd_url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Unite8_Sports_1HD/index/index.m3u8?__hdnea__=st=1797744707~exp=1797831107~acl=/*~hmac=17aa0172560ccd3f7c6ad79303aec02e7e75c942be85aa2e3630488761793c57",
-        "headers": {
-            "cookie": "__hdnea__=st=1797744707~exp=1797831107~acl=/*~hmac=17aa0172560ccd3f7c6ad79303aec02e7e75c942be85aa2e3630488761793c57"
-        },
-        "expires_in": null,
-        "clearkey": ""
-    },
-    {
-        "id": "0-9-channel_2105335046",
-        "name": "Unite8 Sports 2 HD",
-        "group": "LIVE SPORTS | STREAMX",
-        "logo": "https://i.postimg.cc/htng2RH2/Unite8-2HD.png",
-        "user_agent": "Premium Plugx",
-        "type": "dash",
-        "mpd_url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Unite8_Sports_2HD/index/index.m3u8?__hdnea__=st=1797744707~exp=1797831107~acl=/*~hmac=17aa0172560ccd3f7c6ad79303aec02e7e75c942be85aa2e3630488761793c57",
-        "headers": {
-            "cookie": "__hdnea__=st=1797744707~exp=1797831107~acl=/*~hmac=17aa0172560ccd3f7c6ad79303aec02e7e75c942be85aa2e3630488761793c57"
-        },
-        "expires_in": null,
-        "clearkey": ""
-    },
-    {
-        "id": "1003",
-        "name": "Unite8 Sports 1 HD | TATA PLAY",
-        "group": "LIVE SPORTS | STREAMX",
-        "logo": "https://i.postimg.cc/FKh4DWFG/unite8-1.jpg",
-        "user_agent": "Premium Plugx",
-        "type": "dash",
-        "mpd_url": "http://103.155.18.186:8000/play/a125/index.m3u8?__hdnea__=st=1797744707~exp=1797831107~acl=/*~hmac=17aa0172560ccd3f7c6ad79303aec02e7e75c942be85aa2e3630488761793c57",
-        "headers": {
-            "cookie": "__hdnea__=st=1797744707~exp=1797831107~acl=/*~hmac=17aa0172560ccd3f7c6ad79303aec02e7e75c942be85aa2e3630488761793c57"
-        },
-        "expires_in": null,
-        "clearkey": ""
-    },
-    {
-        "id": "1011",
-        "name": "Unite8 Sports 2 HD | TATA PLAY",
-        "group": "LIVE SPORTS | STREAMX",
-        "logo": "https://i.postimg.cc/qRX6WZ2w/unite8-2.jpg",
-        "user_agent": "Premium Plugx",
-        "type": "dash",
-        "mpd_url": "http://103.155.18.186:8000/play/a126/index.m3u8?__hdnea__=st=1797744707~exp=1797831107~acl=/*~hmac=17aa0172560ccd3f7c6ad79303aec02e7e75c942be85aa2e3630488761793c57",
-        "headers": {
-            "cookie": "__hdnea__=st=1797744707~exp=1797831107~acl=/*~hmac=17aa0172560ccd3f7c6ad79303aec02e7e75c942be85aa2e3630488761793c57"
-        },
-        "expires_in": null,
-        "clearkey": ""
-    },
-    {
-        "id": "1018",
-        "name": "TSN 1",
-        "group": "LIVE SPORTS | STREAMX",
-        "logo": "https://r2.thesportsdb.com/images/media/channel/logo/upsspx1433379567.png",
-        "user_agent": "Premium Plugx",
-        "type": "dash",
-        "mpd_url": "https://otte-qw.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-        "headers": {
-            "cookie": "__hdnea__=st=1797744707~exp=1797831107~acl=/*~hmac=17aa0172560ccd3f7c6ad79303aec02e7e75c942be85aa2e3630488761793c57"
-        },
-        "expires_in": null,
-        "clearkey": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-    },
-    {
-        "id": "1460",
-        "name": "FOX SPORTS 4K",
-        "group": "LIVE SPORTS | STREAMX",
-        "logo": "https://i.postimg.cc/JnnFsQZG/FOX-4K.png",
-        "user_agent": "Premium Plugx",
-        "type": "dash",
-        "mpd_url": "https://otte-qw.live.pv-cdn.net/bom-nitro/live/clients/enc/xperu6ixu9/out/v1/31d30c91fc65458789b84209d3fa22e4/cenc.mpd",
-        "headers": {
-            "cookie": "__hdnea__=st=1797744707~exp=1797831107~acl=/*~hmac=17aa0172560ccd3f7c6ad79303aec02e7e75c942be85aa2e3630488761793c57"
-        },
-        "expires_in": null,
-        "clearkey": "1f68713028d439ec03be07f56c1d6213:20093db6455160fffed4c394def3193d"
-    },
-    {
         "id": "146",
         "name": "History TV18 HD",
         "group": "Infotainment",
@@ -16884,20 +16800,6 @@
         "clearkey": "562ced7d59e75c6f858b5e0483df4ed1:c34371cab0b0ed52eae71c781f73304e,35d66127a39050f69968ef27a49c85b3:b607212775957b559354619957a02fb2"
     },
     {
-        "id": "3509",
-        "name": "SET HD STB",
-        "group": "Entertainment",
-        "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SETHDSTB.png",
-        "user_agent": "Premium Plugx",
-        "type": "dash",
-        "mpd_url": "https://jiotvmblive.cdn.jio.com/bpk-tv/SETHDSTB_MOB/WDVLive/index.mpd",
-        "headers": {
-            "cookie": "__hdnea__=st=1798033724~exp=1798120124~acl=/*~hmac=f8179c425f5d0a5b687a2914c01c402754f2a565db895b54c0bf0542b982e474"
-        },
-        "expires_in": null,
-        "clearkey": "b7f1767b0768565b9ecd511401924ea8:b7d5397b8ef277005849907ce38d2765,9ce28aed29d65f71abd989c5546484fb:37126d4e78fc2f2851774ae13992a811"
-    },
-    {
         "id": "3510",
         "name": "Sony Sports Ten 1 HD",
         "group": "Sports",
@@ -18362,7 +18264,7 @@
         "type": "dash",
         "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/index.mpd",
         "headers": {
-            "cookie": "__hdnea__=st=1798033541~exp=1798055141~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=c772d29314d9bd8ed19bb5c91d3fa9fe4d5af8bfc901f956d4eb7e31bd0a107c"
+            "cookie": "__hdnea__=st=1798055721~exp=1798077321~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=6736b540b3cd1739618ff4d746d439599d0784365df38bff81faad87830bbf6b"
         },
         "expires_in": null,
         "clearkey": "ea7985dacbb95f1c9d62e5a1675142e5:39d5910ca04841b5f32bf24623cdae58"
@@ -18376,7 +18278,7 @@
         "type": "dash",
         "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd",
         "headers": {
-            "cookie": "__hdnea__=st=1798033541~exp=1798055141~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=0db85c1ca5a8ecf8ac36b02d90f7ed89da4ac3e73ef23c0b957796bfc844910d"
+            "cookie": "__hdnea__=st=1798055721~exp=1798077321~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=d457066e66502324cd77875f1c9c4b5ca915565bc69af7b350b30facf5821b22"
         },
         "expires_in": null,
         "clearkey": "45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba"
@@ -18390,7 +18292,7 @@
         "type": "dash",
         "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndXploreHD_BTS/WDVLive/index.mpd",
         "headers": {
-            "cookie": "__hdnea__=st=1798033534~exp=1798055134~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=6cc637e0e1392b00795ea5ac2f05618de8611950b738198f308fcf109656cbb2"
+            "cookie": "__hdnea__=st=1798055716~exp=1798077316~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=268743c626fe0dd687129ee8eda43e29f9c25c8376462c25f8299eb058fa6a86"
         },
         "expires_in": null,
         "clearkey": "67e52f4bdcfc525898be0446feb7f185:8cf5c24b168105bca24b358eb05f6df4"
