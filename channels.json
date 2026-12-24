@@ -18264,7 +18264,7 @@
         "type": "dash",
         "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/index.mpd",
         "headers": {
-            "cookie": "__hdnea__=st=1798122320~exp=1798143920~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=383f5348c5a611709280e38ad88aed8e0fba7e6f51f6a99bfe5c7a6023d40909"
+            "cookie": "__hdnea__=st=1798144533~exp=1798166133~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=f4a676833a0ffc15fcfa7aade4954e656fed4f6b5ad7f46112d9c64b01a8020c"
         },
         "expires_in": null,
         "clearkey": "ea7985dacbb95f1c9d62e5a1675142e5:39d5910ca04841b5f32bf24623cdae58"
@@ -18278,7 +18278,7 @@
         "type": "dash",
         "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd",
         "headers": {
-            "cookie": "__hdnea__=st=1798122320~exp=1798143920~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=1be382544cdb6d3306af55d0693afcfc0158e4ea28a4d1940f3181cb8af84a60"
+            "cookie": "__hdnea__=st=1798144532~exp=1798166132~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=72ee20f13980ec499ef9ee8390daa836c7ea8d031c04b9575a1789c2581aa4e9"
         },
         "expires_in": null,
         "clearkey": "45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba"
@@ -18292,7 +18292,7 @@
         "type": "dash",
         "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndXploreHD_BTS/WDVLive/index.mpd",
         "headers": {
-            "cookie": "__hdnea__=st=1798122316~exp=1798143916~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=13929657c6a9ac4006ce9c9e23e67f48940ff589a3e09132ce00407f24ce39d2"
+            "cookie": "__hdnea__=st=1798144529~exp=1798166129~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=e558233e8463f15edaa3ee6b648bb9c553ebb1bba8af01469ab5b16576ac83e7"
         },
         "expires_in": null,
         "clearkey": "67e52f4bdcfc525898be0446feb7f185:8cf5c24b168105bca24b358eb05f6df4"
